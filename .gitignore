@@ -1,0 +1,25 @@
+# ================================
+# Virtual Environment
+# ================================
+# Local Python virtual environment (machine-specific dependencies)
+venv/
+
+# ================================
+# Python Bytecode Files
+# ================================
+# Automatically generated compiled Python files
+__pycache__/
+*.pyc
+
+# ================================
+# Django Local Database
+# ================================
+# Default SQLite database used in development
+# (Production uses PostgreSQL or other DB)
+db.sqlite3
+
+# ================================
+# Environment Variables
+# ================================
+# Contains sensitive data like SECRET_KEY, DB credentials, API keys
+.env
