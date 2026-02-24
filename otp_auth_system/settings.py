@@ -49,7 +49,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'djproject_home.urls'
+ROOT_URLCONF = 'otp_auth_system.urls'
 
 TEMPLATES = [
     {
@@ -66,7 +66,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'djproject_home.wsgi.application'
+WSGI_APPLICATION = 'otp_auth_system.wsgi.application'
 
 
 # Database
